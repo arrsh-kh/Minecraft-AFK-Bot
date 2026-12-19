@@ -1,0 +1,13 @@
+{
+  "serverHost": "SERVER_ADDRESS",
+  "serverPort": SERVER_PORT,
+  "botChunk": 6,
+  "version": "VERSION",
+  "botUsernames": [
+    "bot1",
+    "bot2",
+    "bot3",
+    "bot4"
+  ],
+  "discordToken": "YOUR_DISCORD_BOT_TOKEN"
+}
